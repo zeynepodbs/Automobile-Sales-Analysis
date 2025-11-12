@@ -1,7 +1,7 @@
 # Automobile Sales Analysis
 
 This project analyzes historical automobile sales data to explore key economic and seasonal factors that influence sales trends.  
-Developed as part of the **IBM Data Visualization (DV0101EN)** course on Coursera, this notebook applies data analysis and visualization techniques to real-world datasets.
+Developed as part of the **IBM Data Visualization ** course on Coursera, this notebook applies data analysis and visualization techniques to real-world datasets.
 
 ---
 
